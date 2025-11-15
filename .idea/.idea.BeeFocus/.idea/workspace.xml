@@ -8,7 +8,33 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="53412595-8e18-4960-a549-39ebf542a94c" name="Changes" comment="" />
+    <list default="true" id="53412595-8e18-4960-a549-39ebf542a94c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Application/DTOs/SubjectDto.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Interfaces/ISubjectRepository.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetAllSubjects/GetAllSubjectsQuery.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetAllSubjects/GetAllSubjectsQueryHandler.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetSubjectsByCategory/GetSubjectsByCategoryQuery.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetSubjectsByCategory/GetSubjectsByCategoryQueryHandler.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetSubjectsByField/GetSubjectsByFieldQuery.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetSubjectsByField/GetSubjectsByFieldQueryHandler.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Domain/Entities/Subject.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Domain/Enums/ExamCategory.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Domain/Enums/StudyField.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Extensions/SubjectsModuleExtensions.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.BeeFocus/.idea/copilotDiffState.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.BeeFocus/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.BeeFocus/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/BeeFocus.sln" beforeDir="false" afterPath="$PROJECT_DIR$/BeeFocus.sln" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BeeFocus.API/BeeFocus.API.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/src/BeeFocus.API/BeeFocus.API.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BeeFocus.API/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/src/BeeFocus.API/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BeeFocus.Lessons/Application/DTOs/LessonDto.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BeeFocus.Lessons/Application/Interfaces/ILessonRepository.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BeeFocus.Lessons/BeeFocus.Lessons.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/BeeFocus.Subjects.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BeeFocus.Lessons/Domain/Lesson.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BeeFocus.Lessons/Endpoints/LessonEndpoints.cs" beforeDir="false" afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Endpoints/SubjectsEndpoints.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BeeFocus.Lessons/Persistence/LessonRepository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Persistence/SubjectRepository.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BeeFocus.Lessons/Persistence/LessonsDbContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Persistence/SubjectsDbContext.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/BeeFocus.Lessons/Persistence/Seed/LessonsSeed.cs" beforeDir="false" afterPath="$PROJECT_DIR$/src/BeeFocus.Subjects/Persistence/Seed/SubjectsSeed.cs" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,6 +43,21 @@
   <component name="DpaMonitoringSettings">
     <option name="firstShow" value="false" />
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "clkibrahim"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/clkibrahim/BeeFocusServer.git",
+    "accountId": "3210b7c6-1609-4f5a-89a0-38d58402c8d6"
+  }
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Auth/Application/Behaviors/ValidationBehavior.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Auth/Application/Commands/Login/LoginCommand.cs" root0="FORCE_HIGHLIGHTING" />
@@ -42,14 +83,24 @@
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Auth/Infrastructure/Services/JwtTokenService.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Auth/Infrastructure/Services/PasswordHasher.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Auth/Persistence/AuthDbContext.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Lessons/Application/Interfaces/ILessonRepository.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Lessons/Domain/Lesson.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Lessons/Persistence/LessonRepository.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Lessons/Persistence/LessonsDbContext.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Lessons/Persistence/Seed/LessonsSeed.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Shared/Interfaces/IPasswordHasher.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Shared/Kernel/BaseEntity.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Shared/Kernel/Result.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Application/DTOs/SubjectDto.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Interfaces/ISubjectRepository.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetAllSubjects/GetAllSubjectsQuery.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetAllSubjects/GetAllSubjectsQueryHandler.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetSubjectsByCategory/GetSubjectsByCategoryQuery.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetSubjectsByCategory/GetSubjectsByCategoryQueryHandler.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Application/Queries/GetSubjectsByField/GetSubjectsByFieldQueryHandler.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Domain/Entities/Subject.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Domain/Enums/ExamCategory.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Domain/Enums/StudyField.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Endpoints/SubjectsEndpoints.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Extensions/SubjectsModuleExtensions.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Persistence/Seed/SubjectsSeed.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Persistence/SubjectRepository.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/BeeFocus.Subjects/Persistence/SubjectsDbContext.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Users/Application/Commands/ChangePassword/ChangePasswordCommand.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Users/Application/Commands/ChangePassword/ChangePasswordCommandHandler.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/BeeFocus.Users/Application/Commands/UpdateProfile/UpdateProfileCommand.cs" root0="FORCE_HIGHLIGHTING" />
@@ -71,6 +122,9 @@
   &quot;associatedIndex&quot;: 8
 }</component>
   <component name="ProjectId" id="35T6om0gTpNhVVSpU7p9dcBc0we" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -81,6 +135,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "feature/lessons",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -131,7 +186,7 @@
       <option name="presentableId" value="Default" />
       <updated>1763121894569</updated>
       <workItem from="1763121895089" duration="6466000" />
-      <workItem from="1763208493328" duration="13796000" />
+      <workItem from="1763208493328" duration="19620000" />
     </task>
     <servers />
   </component>

@@ -20,6 +20,7 @@
     <ProjectReference Include="..\BeeFocus.Shared\BeeFocus.Shared.csproj" />
     <ProjectReference Include="..\BeeFocus.Users\BeeFocus.Users.csproj" />
     <ProjectReference Include="..\BeeFocus.Auth\BeeFocus.Auth.csproj" />
+    <ProjectReference Include="..\BeeFocus.Subjects\BeeFocus.Subjects.csproj" />
   </ItemGroup>
 
 </Project>

@@ -13,7 +13,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BeeFocus.Auth", "src\BeeFoc
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BeeFocus.Users", "src\BeeFocus.Users\BeeFocus.Users.csproj", "{75F07E7F-1988-4A1B-8860-8403231E5689}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BeeFocus.Lessons", "src\BeeFocus.Lessons\BeeFocus.Lessons.csproj", "{CFEE0898-0973-4453-9066-6845B39694FB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BeeFocus.Subjects", "src\BeeFocus.Subjects\BeeFocus.Subjects.csproj", "{CFEE0898-0973-4453-9066-6845B39694FB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
