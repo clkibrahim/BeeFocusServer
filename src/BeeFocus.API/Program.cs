@@ -2,6 +2,8 @@ using BeeFocus.Users;
 using BeeFocus.Users.Endpoints;
 using BeeFocus.Auth;
 using BeeFocus.Auth.Endpoints;
+using BeeFocus.Subjects.Extensions;
+using BeeFocus.Subjects.Endpoints;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
@@ -14,7 +16,12 @@ var connectionString = builder.Configuration.GetConnectionString("Postgres");
 // Add modules
 builder.Services.AddUsersModule(connectionString!);
 builder.Services.AddAuthModule(connectionString!);
-builder.Services.AddMediatR(cfg => cfg.RegisterServicesFromAssemblyContaining<BeeFocus.Auth.Application.Commands.Login.LoginCommand>());
+builder.Services.AddSubjectsModule(connectionString!);
+builder.Services.AddMediatR(cfg => 
+{
+    cfg.RegisterServicesFromAssemblyContaining<BeeFocus.Auth.Application.Commands.Login.LoginCommand>();
+    cfg.RegisterServicesFromAssemblyContaining<BeeFocus.Subjects.Application.Queries.GetAllSubjects.GetAllSubjectsQuery>();
+});
 
 // JWT Authentication - IMPORTANT: Clear default claim mappings first
 System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.DefaultInboundClaimTypeMap.Clear();
@@ -173,6 +180,6 @@ app.UseAuthorization();
 // Map endpoints
 app.MapAuthEndpoints();
 app.MapUserEndpoints();
+app.MapSubjectsEndpoints();
 
 app.Run();
-
