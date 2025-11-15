@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B0DF481A-A35F-4747-8CFB-09177902383A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BeeFocus.API", "src\BeeFocus.API\BeeFocus.API.csproj", "{D58F637F-09A8-4850-BC6C-E8C1DAAB12F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BeeFocus.Shared", "src\BeeFocus.Shared\BeeFocus.Shared.csproj", "{7342805E-1CF0-4BD1-8CA2-E5F819BB4A92}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BeeFocus.Auth", "src\BeeFocus.Auth\BeeFocus.Auth.csproj", "{511488F6-E8B1-49B5-9B1A-DDD29DF529AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BeeFocus.Users", "src\BeeFocus.Users\BeeFocus.Users.csproj", "{75F07E7F-1988-4A1B-8860-8403231E5689}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BeeFocus.Lessons", "src\BeeFocus.Lessons\BeeFocus.Lessons.csproj", "{CFEE0898-0973-4453-9066-6845B39694FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D58F637F-09A8-4850-BC6C-E8C1DAAB12F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D58F637F-09A8-4850-BC6C-E8C1DAAB12F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D58F637F-09A8-4850-BC6C-E8C1DAAB12F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D58F637F-09A8-4850-BC6C-E8C1DAAB12F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7342805E-1CF0-4BD1-8CA2-E5F819BB4A92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7342805E-1CF0-4BD1-8CA2-E5F819BB4A92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7342805E-1CF0-4BD1-8CA2-E5F819BB4A92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7342805E-1CF0-4BD1-8CA2-E5F819BB4A92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{511488F6-E8B1-49B5-9B1A-DDD29DF529AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{511488F6-E8B1-49B5-9B1A-DDD29DF529AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{511488F6-E8B1-49B5-9B1A-DDD29DF529AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{511488F6-E8B1-49B5-9B1A-DDD29DF529AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75F07E7F-1988-4A1B-8860-8403231E5689}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75F07E7F-1988-4A1B-8860-8403231E5689}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75F07E7F-1988-4A1B-8860-8403231E5689}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75F07E7F-1988-4A1B-8860-8403231E5689}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFEE0898-0973-4453-9066-6845B39694FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFEE0898-0973-4453-9066-6845B39694FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFEE0898-0973-4453-9066-6845B39694FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFEE0898-0973-4453-9066-6845B39694FB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D58F637F-09A8-4850-BC6C-E8C1DAAB12F2} = {B0DF481A-A35F-4747-8CFB-09177902383A}
+		{7342805E-1CF0-4BD1-8CA2-E5F819BB4A92} = {B0DF481A-A35F-4747-8CFB-09177902383A}
+		{511488F6-E8B1-49B5-9B1A-DDD29DF529AF} = {B0DF481A-A35F-4747-8CFB-09177902383A}
+		{75F07E7F-1988-4A1B-8860-8403231E5689} = {B0DF481A-A35F-4747-8CFB-09177902383A}
+		{CFEE0898-0973-4453-9066-6845B39694FB} = {B0DF481A-A35F-4747-8CFB-09177902383A}
+	EndGlobalSection
+EndGlobal
