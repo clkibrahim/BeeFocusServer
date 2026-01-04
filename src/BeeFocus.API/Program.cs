@@ -4,6 +4,7 @@ using BeeFocus.Auth;
 using BeeFocus.Auth.Endpoints;
 using BeeFocus.Subjects.Extensions;
 using BeeFocus.Subjects.Endpoints;
+using BeeFocus.StudySessions.Extensions;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
@@ -11,16 +12,22 @@ using System.Security.Claims;
 using FluentValidation;
 
 var builder = WebApplication.CreateBuilder(args);
+
+// Mobil cihazlardan erişim için tüm IP'leri dinle
+builder.WebHost.UseUrls("http://0.0.0.0:5000");
+
 var connectionString = builder.Configuration.GetConnectionString("Postgres");
 
 // Add modules
 builder.Services.AddUsersModule(connectionString!);
 builder.Services.AddAuthModule(connectionString!);
 builder.Services.AddSubjectsModule(connectionString!);
+builder.Services.AddStudySessionsModule(connectionString!);
 builder.Services.AddMediatR(cfg => 
 {
     cfg.RegisterServicesFromAssemblyContaining<BeeFocus.Auth.Application.Commands.Login.LoginCommand>();
     cfg.RegisterServicesFromAssemblyContaining<BeeFocus.Subjects.Application.Queries.GetAllSubjects.GetAllSubjectsQuery>();
+    cfg.RegisterServicesFromAssemblyContaining<BeeFocus.StudySessions.Application.Commands.StartSession.StartSessionCommand>();
 });
 
 // JWT Authentication - IMPORTANT: Clear default claim mappings first
@@ -172,7 +179,7 @@ app.UseExceptionHandler(errorApp =>
     });
 });
 
-app.UseHttpsRedirection();
+// app.UseHttpsRedirection(); // Mobil erişim için devre dışı bırakıldı
 app.UseCors();
 app.UseAuthentication();
 app.UseAuthorization();
@@ -181,5 +188,7 @@ app.UseAuthorization();
 app.MapAuthEndpoints();
 app.MapUserEndpoints();
 app.MapSubjectsEndpoints();
+app.MapStudySessionsEndpoints();
+
 
 app.Run();
