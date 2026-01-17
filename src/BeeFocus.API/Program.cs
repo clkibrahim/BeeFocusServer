@@ -5,6 +5,8 @@ using BeeFocus.Auth.Endpoints;
 using BeeFocus.Subjects.Extensions;
 using BeeFocus.Subjects.Endpoints;
 using BeeFocus.StudySessions.Extensions;
+using BeeFocus.Analytics.Extensions;
+using BeeFocus.Analytics.Endpoints;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
@@ -23,11 +25,13 @@ builder.Services.AddUsersModule(connectionString!);
 builder.Services.AddAuthModule(connectionString!);
 builder.Services.AddSubjectsModule(connectionString!);
 builder.Services.AddStudySessionsModule(connectionString!);
+builder.Services.AddAnalyticsModule();
 builder.Services.AddMediatR(cfg => 
 {
     cfg.RegisterServicesFromAssemblyContaining<BeeFocus.Auth.Application.Commands.Login.LoginCommand>();
     cfg.RegisterServicesFromAssemblyContaining<BeeFocus.Subjects.Application.Queries.GetAllSubjects.GetAllSubjectsQuery>();
     cfg.RegisterServicesFromAssemblyContaining<BeeFocus.StudySessions.Application.Commands.StartSession.StartSessionCommand>();
+    cfg.RegisterServicesFromAssemblyContaining<BeeFocus.Analytics.Application.Queries.GetAllTimeStats.GetAllTimeStatsQuery>();
 });
 
 // JWT Authentication - IMPORTANT: Clear default claim mappings first
@@ -189,6 +193,7 @@ app.MapAuthEndpoints();
 app.MapUserEndpoints();
 app.MapSubjectsEndpoints();
 app.MapStudySessionsEndpoints();
+app.MapAnalyticsEndpoints();
 
 
 app.Run();

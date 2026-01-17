@@ -22,6 +22,7 @@
     <ProjectReference Include="..\BeeFocus.Auth\BeeFocus.Auth.csproj" />
     <ProjectReference Include="..\BeeFocus.Subjects\BeeFocus.Subjects.csproj" />
     <ProjectReference Include="..\BeeFocus.StudySessions\BeeFocus.StudySessions.csproj" />
+    <ProjectReference Include="..\BeeFocus.Analytics\BeeFocus.Analytics.csproj" />
   </ItemGroup>
 
 </Project>
